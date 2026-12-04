@@ -18,3 +18,8 @@ EXAMPLES = {
         "3+ years of experience with JavaScript and Python, strong English communication."
     ),
 }
+
+@st.cache_resource
+def load_model():
+    bundle = joblib.load("model/fake_job_model.joblib")
+    return bundle["vectorizer"], bundle["model"]

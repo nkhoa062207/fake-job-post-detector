@@ -1,6 +1,9 @@
 # Fake Job Post Detector
 Detects fraudulent job postings using machine learning. Built with Python, scikit-learn, and Streamlit.
 
+## Status
+In progress
+
 **[Try the live app](PASTE-YOUR-STREAMLIT-LINK-HERE)**
 
 ## Problem
